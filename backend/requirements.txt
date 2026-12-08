@@ -1,0 +1,2 @@
+# Aucune bibliothèque à installer pour l'instant : sonder_video.py n'utilise que Python
+# et le programme ffprobe (livré avec FFmpeg, déjà installé dans C:\Program Files\ffmpeg\bin).

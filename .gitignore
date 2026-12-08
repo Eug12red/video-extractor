@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.json.tmp
+# vidéos d'entrée et résultats : lourds, restent sur la machine (on garde juste les dossiers)
+backend/in/*
+backend/out/*
+!backend/in/.gitkeep
+!backend/out/.gitkeep
+*.bak
